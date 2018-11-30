@@ -30,10 +30,10 @@
 * `git push origin <branch-name>`
 
 **Git merge & Push**
-* `git checkout master`
-* `git pull origin master`
-* `git merge test`
-* `git push origin master`
+* `git checkout <MergeIntoBranch>` # This branch which you want to merge other branch
+* `git pull origin <MergeIntoBranch>` # make sure you have latest changes
+* `git merge <BranchToMerge>` # merge branch
+* `git push origin <MergeIntoBranch>` # Push merged changed. Well, if there are no conflicts
 
 **Delete a tag**
 * `git tag -d tagname`
