@@ -65,5 +65,31 @@
 **Checkout a new branch from other repo**
 * `git fetch`
 * `git checkout -b <LocalBranchname> <LocalRepoAlias>/<RemoteBranchname>`
-* `ex : git checkout -b masterLoyalty LoyaltyRepo/master`
+* `ex : git checkout -b masterNZ NZRepo/master`
 
+**Details of the remote repo**
+* `git remote show <RepoAliasName>`
+* `ex : git remote show NZRepo`
+
+**Configure git user name**
+* `git config --global user.name “S P”`
+
+**Configure git email**
+* `git config --global user.email “email.id@provider.com”`
+
+**Get config details**
+* `git config --list`
+* `git config user.name`
+* `git config user.email`
+
+**Rename branch on the remote**
+* `git branch -m old_branch new_branch` # Rename branch locally
+* `git push origin :old_branch` # Delete the old branch
+* `git push --set-upstream origin new_branch` # Push the new branch, set local branch
+
+**Delete stash**
+* `git stash drop stash@{5}`
+* `git stash drop` - If only one in the list
+
+**Ignore Untracked files**
+* `git status --porcelain | grep '^??' | cut -c4- >> .gitignore`
