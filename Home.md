@@ -93,3 +93,6 @@
 
 **Ignore Untracked files**
 * `git status --porcelain | grep '^??' | cut -c4- >> .gitignore`
+
+**Change commit message of unpushed commits**
+* `git commit --amend -m "New Message"` 
