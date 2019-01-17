@@ -96,3 +96,9 @@
 
 **Change commit message of unpushed commits**
 * `git commit --amend -m "New Message"` 
+
+**Delete a local branch**
+* `git branch -d branch_name`
+
+**Force delete a local branch**
+* `git branch -D branch_name`
